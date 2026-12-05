@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drop-down menus | Garden Club</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="vendor/daisyui-4.12.24/full.css">
+  <link rel="stylesheet" href="css/demo.css">
+</head>
+<body>
+<div class="navbar bg-base-200" role="navigation" aria-label="Main navigation">
+  <div class="navbar-start"><a class="btn btn-ghost text-xl" href="index.html">Garden Club</a></div>
+  <div class="navbar-end"><ul class="menu menu-horizontal demo-links"><li><a href="dialogs.html">Dialogs</a></li><li><a href="side-panel.html">Side panel</a></li><li><a href="menus.html">Drop-down menus</a></li><li><a href="panels.html">Panels</a></li><li><a href="tabs.html">Tabs</a></li><li><a href="alerts.html">Alerts</a></li><li><a href="form.html">Forms</a></li><li><a href="loading.html">Loading</a></li><li><a href="themes.html">Themes</a></li></ul></div>
+</div>
+<main class="demo-main">
+<h1 class="demo-title">Drop-down menus</h1>
+<details class="dropdown" id="seasonMenu">
+  <summary class="btn m-1">Season</summary>
+  <ul class="menu dropdown-content bg-base-100 rounded-box z-10 w-52 p-2 shadow">
+    <li><a href="#" class="menu-active active" data-choice>Spring</a></li>
+    <li><a href="#" data-choice>Summer</a></li>
+    <li class="menu-disabled disabled"><a aria-disabled="true">Winter</a></li>
+  </ul>
+</details>
+<p id="chosen">Chosen: Spring</p>
+<script>
+  document.querySelectorAll('#seasonMenu [data-choice]').forEach((a) => a.addEventListener('click', (e) => {
+    e.preventDefault();
+    document.querySelectorAll('#seasonMenu [data-choice]').forEach((x) => x.classList.remove('menu-active', 'active'));
+    a.classList.add('menu-active', 'active');
+    document.getElementById('chosen').textContent = 'Chosen: ' + a.textContent.trim();
+    document.getElementById('seasonMenu').removeAttribute('open');
+  }));
+</script>
+</main>
+</body>
+</html>

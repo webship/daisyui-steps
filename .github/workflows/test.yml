@@ -90,6 +90,9 @@ jobs:
       - name: Run the assertions that must fail on the 5 pages
         run: npm run test:must-fail
 
+      - name: Check that the 5 pages stay readable in the light and the dark theme
+        run: npm run test:contrast
+
 
       - name: Run the test suite on the 4 pages
         env:
@@ -102,6 +105,11 @@ jobs:
           LAUNCH_URL: http://daisyui-steps-demo.ddev.site/4
           MUST_FAIL_TAGS: '@must-fail and not @daisy5'
         run: npm run test:must-fail
+
+      - name: Check that the 4 pages stay readable in the light and the dark theme
+        env:
+          LAUNCH_URL: http://daisyui-steps-demo.ddev.site/4
+        run: npm run test:contrast
 
 
       - name: Upload test report

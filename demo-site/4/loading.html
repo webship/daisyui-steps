@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loading | Garden Club</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="vendor/daisyui-4.12.24/full.css">
+  <link rel="stylesheet" href="css/demo.css">
+</head>
+<body>
+<div class="navbar bg-base-200" role="navigation" aria-label="Main navigation">
+  <div class="navbar-start"><a class="btn btn-ghost text-xl" href="index.html">Garden Club</a></div>
+  <div class="navbar-end"><ul class="menu menu-horizontal demo-links"><li><a href="dialogs.html">Dialogs</a></li><li><a href="side-panel.html">Side panel</a></li><li><a href="menus.html">Drop-down menus</a></li><li><a href="panels.html">Panels</a></li><li><a href="tabs.html">Tabs</a></li><li><a href="alerts.html">Alerts</a></li><li><a href="form.html">Forms</a></li><li><a href="loading.html">Loading</a></li><li><a href="themes.html">Themes</a></li></ul></div>
+</div>
+<main class="demo-main">
+<h1 class="demo-title">Loading</h1>
+<button class="btn btn-primary" data-progress="upload">Upload the photos</button>
+<progress class="progress progress-primary w-56 demo-block" id="upload" value="0" max="100" aria-label="Upload"></progress>
+<script>
+  // The upload: a loading spinner beside the button while the page's own interval timer fills the bar to 100%
+  // (about eight seconds, as a real upload would take).
+  document.querySelectorAll('[data-progress]').forEach((b) => b.addEventListener('click', () => {
+    if (b.querySelector('.loading')) return;
+    const bar = document.getElementById(b.dataset.progress);
+    const spin = document.createElement('span'); spin.className = 'loading loading-spinner'; spin.setAttribute('aria-label', 'Loading');
+    b.prepend(spin);
+    let v = 0; bar.value = 0;
+    const t = setInterval(() => { v += 5; bar.value = v; if (v >= 100) { clearInterval(t); spin.remove(); } }, 400);
+  }));
+</script>
+</main>
+</body>
+</html>
