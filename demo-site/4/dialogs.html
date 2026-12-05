@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dialogs | Garden Club</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="vendor/daisyui-4.12.24/full.css">
+  <link rel="stylesheet" href="css/demo.css">
+</head>
+<body>
+<div class="navbar bg-base-200" role="navigation" aria-label="Main navigation">
+  <div class="navbar-start"><a class="btn btn-ghost text-xl" href="index.html">Garden Club</a></div>
+  <div class="navbar-end"><ul class="menu menu-horizontal demo-links"><li><a href="dialogs.html">Dialogs</a></li><li><a href="side-panel.html">Side panel</a></li><li><a href="menus.html">Drop-down menus</a></li><li><a href="panels.html">Panels</a></li><li><a href="tabs.html">Tabs</a></li><li><a href="alerts.html">Alerts</a></li><li><a href="form.html">Forms</a></li><li><a href="loading.html">Loading</a></li><li><a href="themes.html">Themes</a></li></ul></div>
+</div>
+<main class="demo-main">
+<h1 class="demo-title">Dialogs</h1>
+<div class="demo-row">
+  <button class="btn btn-neutral" onclick="plantModal.showModal()">Plan a planting</button>
+  <button class="btn" onclick="shedModal.showModal()">Lock the shed</button>
+</div>
+<dialog id="plantModal" class="modal" aria-labelledby="plantTitle">
+  <div class="modal-box">
+    <form method="dialog"><button class="btn btn-sm btn-circle btn-ghost demo-close" aria-label="Close">✕</button></form>
+    <h3 class="text-lg font-bold" id="plantTitle">New planting</h3>
+    <p class="py-4">Tulips in the north bed, in October.</p>
+    <div class="modal-action"><form method="dialog"><button class="btn btn-primary">Save planting</button> <button class="btn">Cancel</button></form></div>
+  </div>
+  <form method="dialog" class="modal-backdrop"><button aria-label="Close the dialog">close</button></form>
+</dialog>
+<dialog id="shedModal" class="modal" aria-labelledby="shedTitle">
+  <div class="modal-box">
+    <h3 class="text-lg font-bold" id="shedTitle">Lock the shed?</h3>
+    <p class="py-4">The shed stays open until you choose.</p>
+    <div class="modal-action"><form method="dialog"><button class="btn btn-error">Lock it</button> <button class="btn">Leave it open</button></form></div>
+  </div>
+</dialog>
+</main>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Side panel | Garden Club</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="vendor/daisyui-4.12.24/full.css">
+  <link rel="stylesheet" href="css/demo.css">
+</head>
+<body>
+<div class="navbar bg-base-200" role="navigation" aria-label="Main navigation">
+  <div class="navbar-start"><a class="btn btn-ghost text-xl" href="index.html">Garden Club</a></div>
+  <div class="navbar-end"><ul class="menu menu-horizontal demo-links"><li><a href="dialogs.html">Dialogs</a></li><li><a href="side-panel.html">Side panel</a></li><li><a href="menus.html">Drop-down menus</a></li><li><a href="panels.html">Panels</a></li><li><a href="tabs.html">Tabs</a></li><li><a href="alerts.html">Alerts</a></li><li><a href="form.html">Forms</a></li><li><a href="loading.html">Loading</a></li><li><a href="themes.html">Themes</a></li></ul></div>
+</div>
+<main class="demo-main">
+<h1 class="demo-title">Side panel</h1>
+<div class="drawer">
+  <input id="toolsDrawer" type="checkbox" class="drawer-toggle" aria-label="Garden tools">
+  <div class="drawer-content">
+    <label for="toolsDrawer" class="btn btn-primary drawer-button">Show the tools</label>
+    <p>The tools of the club, in a panel at the side.</p>
+  </div>
+  <div class="drawer-side" aria-label="Garden tools">
+    <label for="toolsDrawer" aria-label="Close the tools" class="drawer-overlay"></label>
+    <ul class="menu bg-base-200 text-base-content min-h-full w-80 p-4">
+      <li class="menu-title">Garden tools</li>
+      <li><a href="#">Spades</a></li>
+      <li><a href="#">Watering cans</a></li>
+    </ul>
+  </div>
+</div>
+</main>
+</body>
+</html>
