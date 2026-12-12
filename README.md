@@ -341,6 +341,10 @@ versions, and its native control, its drawn state and its transitions were read
 before and after each action. The steps were written from that, and are proven
 on daisyUI 5.8.3 and 4.12.24 (the demo site), in English, with Chromium.
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 MIT
