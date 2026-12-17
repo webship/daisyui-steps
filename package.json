@@ -1,6 +1,6 @@
 {
   "name": "@webship-js/daisyui-steps",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Cucumber step definitions for the components of any site that uses daisyUI 5 (and 4), a plugin for webship-js (Playwright and Cucumber): dialogs (<dialog>), side panels (the drawer), drop-down menus (<details>), panels and accordions (collapse), tabs, alerts, field states, loading spinners, progress bars and themes. daisyUI ships no JavaScript: the steps follow the native controls its components are built on and check what a person sees, never a fixed time.",
   "main": "tests/step-definitions/daisyui-helpers.js",
   "files": [
