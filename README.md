@@ -2,6 +2,10 @@
 
 # daisyui-steps
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship-js/daisyui-steps) · [GitHub](https://github.com/webship/daisyui-steps) · [Issues](https://github.com/webship/daisyui-steps/issues) · [Releases](https://github.com/webship/daisyui-steps/releases) · [Docs](https://webship.co/docs/webship-js/2.0.x/daisyui-step-definitions) · [Webship-js](https://webship.co/docs/webship-js/2.0.x)
+<!-- links:end -->
+
 Cucumber step definitions for the components of any site that uses daisyUI,
 for [webship-js](https://webship.co/docs/webship-js/2.0.x), a BDD browser
 automation harness built on Playwright and Cucumber-js.
@@ -205,8 +209,16 @@ fields stay at 4.5:1 or more in the light and the dark theme.
 ## Install
 
 ```bash
-npm install --save-dev @webship-js/daisyui-steps
+npm install --save-dev webship-js @webship-js/daisyui-steps
 ```
+
+Then add its steps to `cucumber.js`, after those of webship-js, as in [From nothing to a green run](#from-nothing-to-a-green-run).
+
+In the [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x) (container-based, DDEV by default), the [`@webship.co/workspace-daisyui`](https://webship.co/docs/webship-workspace/1.0.x/plugins/daisyui) plugin builds a site and wires this pack into its tests: see [its Install section](https://github.com/webship/workspace-daisyui#install).
+
+## Users and roles
+
+None: the sites this covers have no sign-in, so no account is needed.
 
 ## Test users
 
